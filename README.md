@@ -1,6 +1,6 @@
 # Zotero Fix Caps
 
-A Zotero 9/10 plugin that fixes inconsistent casing on selected items in one
+A Zotero 9–11 plugin that fixes inconsistent casing on selected items in one
 right-click: ALL-CAPS and sentence-case titles become title case, and ALL-CAPS
 author names become proper case.
 
@@ -56,7 +56,7 @@ whatever capitals they already have (`DNA`, `U.S.`).
 
 ## Install
 
-Requires Zotero 9 or 10.
+Requires Zotero 9, 10 or 11.
 
 1. Download `zotero-fix-caps.xpi` from the latest
    [release](https://github.com/KorhonenAleksi/zotero-fix-caps/releases/latest).
